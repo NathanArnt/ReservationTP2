@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/nathanarnault/Documents/prog/ReservationTP2/build",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -arch arm64 -o CMakeFiles/app.dir/app.cpp.o -c /Users/nathanarnault/Documents/prog/ReservationTP2/app.cpp",
+  "file": "/Users/nathanarnault/Documents/prog/ReservationTP2/app.cpp",
+  "output": "CMakeFiles/app.dir/app.cpp.o"
+}
+]
